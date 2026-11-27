@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Результативность и достижения учащихся ГУО «Средняя школа № 42 г. Могилева» за 2023–2026 годы." />
+  <meta name="theme-color" content="#075c63" />
+  <title>Результативность и достижения учащихся — СШ №42 г. Могилева</title>
+  <link rel="icon" href="assets/favicon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="На главную">
+      <img src="assets/logo.png" alt="Вектор 42" class="brand-logo" />
+      <span class="brand-copy">
+        <strong>Результативность и достижения учащихся</strong>
+        <span>ГУО «Средняя школа № 42 г. Могилева»</span>
+      </span>
+    </a>
+    <nav class="top-nav" aria-label="Навигация">
+      <a href="#top">Главная</a>
+      <a href="#achievements">Достижения</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-image" aria-hidden="true"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <div class="hero-badge">ВЕКТОР 42 · 2023–2026</div>
+        <h1>Результативность<br>и достижения учащихся</h1>
+        <p class="school-name">ГУО «Средняя школа № 42 г. Могилева»</p>
+        <p class="motto">Создаём возможности — поддерживаем способности — достигаем вместе</p>
+        <a class="primary-button" href="#achievements">Смотреть достижения <span>→</span></a>
+      </div>
+      <div class="hero-logo-wrap"><img src="assets/logo.png" alt="Эмблема Вектор 42" /></div>
+    </section>
+
+    <section class="achievements-section" id="achievements">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">База достижений</p>
+          <h2>Найдите нужный результат</h2>
+          <p>Фильтруйте записи по году, направлению и уровню участия или найдите учащегося по фамилии.</p>
+        </div>
+        <div class="result-counter"><span id="visibleCount">0</span><small>результатов</small></div>
+      </div>
+
+      <div class="filter-panel">
+        <div class="search-row">
+          <label class="search-box">
+            <span aria-hidden="true">⌕</span>
+            <input id="searchInput" type="search" placeholder="Фамилия, конкурс, диплом…" autocomplete="off" />
+          </label>
+          <button id="resetBtn" class="reset-button" type="button">Сбросить фильтры</button>
+        </div>
+
+        <div class="filter-group">
+          <span class="filter-label">Год</span>
+          <div class="chips" data-filter="year">
+            <button class="chip active" data-value="all">Все</button>
+            <button class="chip" data-value="2023">2023</button>
+            <button class="chip" data-value="2024">2024</button>
+            <button class="chip" data-value="2025">2025</button>
+            <button class="chip" data-value="2026">2026</button>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <span class="filter-label">Направление</span>
+          <div class="chips chips-wide" data-filter="direction">
+            <button class="chip active" data-value="all">Все направления</button>
+            <button class="chip" data-value="Учебная направленность">Учебная</button>
+            <button class="chip" data-value="Воспитательная направленность">Воспитательная</button>
+            <button class="chip" data-value="Эстетическая направленность">Эстетическая</button>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <span class="filter-label">Уровень</span>
+          <div class="chips" data-filter="level">
+            <button class="chip active" data-value="all">Все уровни</button>
+            <button class="chip" data-value="Городской">Городской</button>
+            <button class="chip" data-value="Областной">Областной</button>
+            <button class="chip" data-value="Республиканский">Республиканский</button>
+            <button class="chip" data-value="Международный">Международный</button>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="cards-toolbar">
+        <div id="activeFilters" class="active-filters"></div>
+        <select id="sortSelect" aria-label="Сортировка">
+          <option value="year-desc">Сначала новые</option>
+          <option value="year-asc">Сначала ранние</option>
+          <option value="level">По уровню</option>
+          <option value="name">По фамилии</option>
+        </select>
+      </div>
+
+      <div id="cards" class="cards-grid" aria-live="polite"></div>
+      <div id="emptyState" class="empty-state" hidden>
+        <div class="empty-icon">☆</div>
+        <h3>По выбранным условиям ничего не найдено</h3>
+        <p>Попробуйте изменить фильтры или поисковый запрос.</p>
+      </div>
+      <button id="loadMoreBtn" class="load-more" type="button">Показать ещё</button>
+    </section>
+
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand">
+      <img src="assets/logo.png" alt="Вектор 42" />
+      <div><strong>ГУО «Средняя школа № 42 г. Могилева»</strong><span>Результативность и достижения учащихся</span></div>
+    </div>
+    <p>Разные сильные стороны. Один вектор. Общий результат.</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
